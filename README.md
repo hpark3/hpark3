@@ -36,11 +36,11 @@
 |---------|-------------|-------|-------|
 | **JobLinker.ai** | AI-assisted job application workflow tool — built and shipped as product owner, coordinating specialised LLM agents through defined task routing, acceptance criteria, and issue-resolution workflows | React · LLM Agent Orchestration | [Live ↗](https://joblinkerai.vercel.app) |
 | **ViewerSaver** | Browser automation tool for document capture and PDF export; features a staged review pipeline, structured error handling, and a controlled release workflow | React · FastAPI · Playwright · Python | [Live ↗](https://viewer-saver.vercel.app) · [Repo ↗](https://github.com/hpark3/viewer-saver) |
-| **MSc Thesis**   | Social media analytics research on UK food supply chains, using Twitter data, sentiment analysis, and text mining to identify consumer-level waste drivers and supply chain recommendations | Research · Text Mining · Sentiment Analysis · Java | [Repo ↗](https://github.com/hpark3/MSc-thesis-2018) |
+| **MSc Thesis**   | Social media analytics research on UK food supply chains, using Twitter data, sentiment analysis, and text mining to identify consumer-level waste drivers and supply chain recommendations | Research · Text Mining · Sentiment Analysis · Java | Private repo |
 <br>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/-Portfolio-black?style=flat&logo=github&logoColor=white)](https://hpark3.github.io/portfolio/)&nbsp;&nbsp;|&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyeran-park-hpark3)&nbsp;&nbsp;|&nbsp;&nbsp;✉️ hyeranp.dev@gmail.com&nbsp;&nbsp;|&nbsp;&nbsp;🗣 한국어 / English
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hyeran-park-hpark3)&nbsp;&nbsp;|&nbsp;&nbsp;✉️ hyeranp.dev@gmail.com&nbsp;&nbsp;|&nbsp;&nbsp;🗣 한국어 / English
 
 </div>
